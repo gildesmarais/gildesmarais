@@ -81,6 +81,7 @@ I fix things where I find them:
 [![Blog](https://img.shields.io/badge/blog-555?style=flat-square)](https://gil.desmarais.de/blog)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gildesmarais/)
 [![SoundCloud](https://img.shields.io/badge/SoundCloud-FF5500?style=flat-square&logo=soundcloud&logoColor=white)](https://soundcloud.com/gildesmarais)
+[![Sponsor](https://img.shields.io/badge/Sponsor-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/gildesmarais)
 
 Off-screen: music, film, movement. Cheers!
 

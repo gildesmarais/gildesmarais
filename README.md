@@ -46,6 +46,7 @@ Status as of 2026-12-16.
 - **navidrome/navidrome**: [respect `prefers-reduced-motion`](https://github.com/navidrome/navidrome/pull/2090) (merged).
 - **whitequark/parser**: [accept UTF-8 string literals with non-UTF-8 byte escapes](https://github.com/whitequark/parser/pull/1097) (open).
 - **kungfusheep/hue**: [sRGB gamma fix](https://github.com/kungfusheep/hue/pull/1) and [error surfacing](https://github.com/kungfusheep/hue/pull/2) (open).
+- **MainasuK/Song-Rating**: [hotkeys to rate a song with a chosen number of stars](https://github.com/MainasuK/Song-Rating/pull/12), Swift in a macOS app for Music.app (merged, 2020).
 - **hacken-in/hacken-in**: [alternative URLs for regions](https://github.com/hacken-in/hacken-in/pull/638), a Rails change with migrations (merged, 2016).
 - **fedy2/yahoo-weather-java-api**: [`java.net.Proxy` support](https://github.com/fedy2/yahoo-weather-java-api/pull/6) (merged, 2013).
 
